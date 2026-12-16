@@ -99,7 +99,7 @@ export function ZakatCard() {
           </Pressable>
           {open && (
             <View style={{ marginTop: 10, gap: 6 }}>
-              <Row label={ar ? 'النصاب (٨٥ جراماً من الذهب)' : 'Nisab (85 g of gold)'} value={`${n(z.nisab)} ${z.currency}`} />
+              <Row label={ar ? 'النصاب (٨٥ جراماً من الذهب عيار ٢١)' : 'Nisab (85 g of 21k gold)'} value={`${n(z.nisab)} ${z.currency}`} />
               <Row label={ar ? 'ما تملكه (الحسابات والكاش والمدخرات، ناقص الديون)' : 'What you hold (accounts, cash, savings, minus debts)'} value={`${n(z.wealth)} ${z.currency}`} />
               <Text style={{ fontFamily: fontBody(lang), fontSize: 11.5, lineHeight: 17, color: tok.muted, textAlign: ar ? 'right' : 'left' }}>
                 {ar ? 'تقدير مما يعرفه سيشات اليوم. لا يعرف إن كان قد مرّ على المال عام هجري كامل، فتأكد من ذلك ومن التفاصيل مع من تثق به.' : 'An estimate from what Seshat knows today. It cannot tell whether you have held this for a full lunar year, so confirm that and the details with someone you trust.'}
